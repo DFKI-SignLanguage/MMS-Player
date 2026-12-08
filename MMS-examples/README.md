@@ -18,4 +18,10 @@ cd MMS-Examples
 make
 ```
 
+You can have parallel computation with the -j option, according to your number of cores
+
+```
+make -j 8
+```
+
 For each *.mms.csv file, corresponding *.mp4 and *.gif files are created.
